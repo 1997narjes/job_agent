@@ -1,0 +1,18 @@
+# Environnement
+venv/
+venv311/
+.env
+
+# Résultats (données personnelles)
+resultats.txt
+mon_cv.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
